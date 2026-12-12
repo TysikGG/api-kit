@@ -1,4 +1,4 @@
-# anymessage
+# anymessage-client
 
 Python client for the [AnyMessage](https://anymessage.shop) email activation API (short-term email activations and long-term IMAP mailboxes).
 
@@ -15,13 +15,13 @@ Official API documentation: <https://anymessage.shop/ru/docs>
 ## Installation
 
 ```bash
-pip install anymessage
+pip install anymessage-client
 ```
 
 Or with `uv`:
 
 ```bash
-uv add anymessage
+uv add anymessage-client
 ```
 
 ## Quick Start

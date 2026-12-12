@@ -1,5 +1,5 @@
 {
-  "name": "anymessage",
+  "name": "anymessage-client",
   "version": "0.1.0",
   "description": "TypeScript client for the AnyMessage short-term and long-term email activation API",
   "main": "./dist/index.js",

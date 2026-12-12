@@ -1,4 +1,4 @@
-# anymessage
+# anymessage-client
 
 TypeScript / JavaScript client for the [AnyMessage](https://anymessage.shop) email activation API (short-term email activations and long-term IMAP mailboxes).
 
@@ -14,13 +14,13 @@ Official API documentation: <https://anymessage.shop/ru/docs>
 ## Installation
 
 ```bash
-npm install anymessage
+npm install anymessage-client
 ```
 
 ## Quick Start
 
 ```typescript
-import { AnyMessage } from "anymessage";
+import { AnyMessage } from "anymessage-client";
 
 const client = new AnyMessage({
   token: process.env.ANYMESSAGE_TOKEN,
@@ -36,7 +36,7 @@ console.log("Available long-term domains:", stock);
 ## Short-Term Email Flow
 
 ```typescript
-import { AnyMessage, AnyMessageWaitMessageError } from "anymessage";
+import { AnyMessage, AnyMessageWaitMessageError } from "anymessage-client";
 
 const client = new AnyMessage(process.env.ANYMESSAGE_TOKEN);
 
@@ -60,7 +60,7 @@ try {
 ## Long-Term Email Flow
 
 ```typescript
-import { AnyMessage } from "anymessage";
+import { AnyMessage } from "anymessage-client";
 
 const client = new AnyMessage(process.env.ANYMESSAGE_TOKEN);
 

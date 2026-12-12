@@ -1,4 +1,3 @@
-# Publish trigger
 # HeroSMS API client
 [build-system]
 requires = ["hatchling"]

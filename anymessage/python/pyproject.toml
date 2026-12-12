@@ -4,7 +4,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "anymessage"
+name = "anymessage-client"
 version = "0.1.0"
 description = "Python client for the AnyMessage short-term and long-term email activation API"
 readme = "README.md"
