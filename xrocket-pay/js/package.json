@@ -1,0 +1,49 @@
+{
+  "name": "xrocket-pay",
+  "version": "0.1.0",
+  "description": "TypeScript client for the xRocket Pay API v1",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "jest",
+    "test:live": "jest --testPathPattern=test/live --testPathIgnorePatterns=/node_modules/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TysikGG/api-kit.git",
+    "directory": "xrocket-pay/js"
+  },
+  "keywords": [
+    "xrocket",
+    "xrocket-pay",
+    "ton",
+    "crypto",
+    "payments",
+    "api-client"
+  ],
+  "license": "ISC",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "axios": "^1.7.9"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.14",
+    "@types/node": "^22.10.2",
+    "axios-mock-adapter": "^2.1.0",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.2.5",
+    "typescript": "^5.7.2"
+  }
+}
